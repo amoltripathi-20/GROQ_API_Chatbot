@@ -1,6 +1,5 @@
-langchain-openai
-langchain
-python-dotenv
-langchain_community
-langchain_core
 streamlit
+langchain
+langchain-groq
+langchain-community
+python-dotenv
